@@ -518,7 +518,7 @@ function go(delay){
 
 function render(){
   setBar(); t0 = Date.now(); var s = STEPS[i];
-  qtrack('step',{stepIndex:i,stepKey:s.id,stepTitle:(s.q||s.id)});
+  qtrack('step',{stepIndex:i,stepKey:s.id,stepTitle:(s.q||s.id)});try{if(window.VTurbQuiz)window.VTurbQuiz.step(i,(s.q||s.id),s.type==='final');}catch(e){}
   ui.className = 'ui'; ui.innerHTML = '';
 
   if(s.type==='capa'){
