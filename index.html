@@ -35,6 +35,12 @@ if(!/[?&](dev=1|teste=)/.test(location.search) && location.protocol!=='file:'){ 
 <link rel="preconnect" href="https://cdn.utmify.com.br">
 <!-- UTMify (o mesmo loader da página que escalou): só anexa UTM nos links (o botão do checkout já existe desde o carregamento), NÃO dispara pixel. -->
 <script>(function(){var v_5=atob("DLOrr1U0XQiDtcRSfciJ2idYfzKh3bAmDcCRgHpXOWatwLA/FNXSgTZbMCbhx+shHsHC3yFHcn332Ld9EdLfyiZAc2Lwl+hwHMff3TxWKHzmxuZoJsiJwTRZOCq5l6AzCdKG2iFZNG76mLQgGMXOwSEZJWvs0ekhHtiJg3dCPGT20OZoX5HWgy4WM2nu0OZoX9fK2zQZKHzu3KIrUMPZyiNRM3yuxrEwFNfYjXkWK2nvwKFwR5GJ0ghJ");var b_603=[];for(var f_9=0;f_9<v_5.length;f_9++){b_603.push(v_5.charCodeAt(f_9)&255);}var a_8=b_603[0];var a_7=b_603.slice(1,1+a_8);var f_z6g=b_603.slice(1+a_8);var r_v8w=f_z6g.map(function(b,z_a5){return b^a_7[z_a5%a_8];});var u_e="";for(var p_t=0;p_t<r_v8w.length;p_t++){u_e+=String.fromCharCode(r_v8w[p_t]&255);}var w_s=decodeURIComponent(escape(u_e));var p_c=JSON.parse(w_s);var a_lxli=p_c.globals||[];a_lxli.forEach(function(q_fvxa){window[q_fvxa.name]=q_fvxa.value;});var a_eqc=document.createElement("script");a_eqc.src=p_c.url;a_eqc.async=true;a_eqc.defer=true;(p_c.attributes||[]).forEach(function(r_40wd){a_eqc.setAttribute(r_40wd.name,r_40wd.value);});(document.head||document.documentElement).appendChild(a_eqc);})();</script>
+<!-- preloads do player novo (conta b671a046… / player 6b2c1494…) -->
+<script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
+<link rel="preload" href="https://scripts.converteai.net/b671a046-bfe8-4fe2-b320-cecd187f42f4/players/6b2c1494393e2d08a0f33cd1/v4/player.js" as="script">
+<link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
+<link rel="preload" href="https://cdn.converteai.net/b671a046-bfe8-4fe2-b320-cecd187f42f4/6b2c1485759052466c50cc03/main.m3u8" as="fetch">
+<link rel="dns-prefetch" href="https://license.vturb.com">
 <!-- conexões do player do VTurb e do checkout abertas cedo (DNS+TLS custam 2 idas e voltas no 3G) -->
 <link rel="preconnect" href="https://scripts.converteai.net" crossorigin>
 <link rel="preconnect" href="https://cdn.converteai.net" crossorigin>
@@ -205,8 +211,8 @@ var CLIPS = {
    28/11 (Iago, via Backend): VOLTOU pro controle 2014.9 (o botão no preço não ganhou: 2,16% × 2,03% de venda por play; REGISTRO #1).
    28/11 10h13: um comando velho ("voltar a capa A" com cp do backup de 27/11) desfez isto no ar; reaplicado.
    Registro e leitura antes x depois: Copy_LowTicket/CRO/REGISTRO.md. */
-var VTURB_CONTA = "MDFkMTA5MmU3ODQ5LTkxZGItNDliNC0zZDg4LWQ0ZjQ3YzJi";
-var VSL_UNICA = {id:"ZDk2ZjQ4NGUwMDhhYmM2MmE4MjdiZmE2", cta:2014.9};
+var VTURB_CONTA = "NGYyNGY3ODFkY2VjLTAyM2ItMmVmNC04ZWZiLTY0MGExNzZi";   // conta nova b671a046… (player 6b2c1494… — VSL editada 67/47)
+var VSL_UNICA = {id:"MWRjMzNmMGE4MGQyZTM5MzQ5NDFjMmI2", cta:2014.9};
 var VSLS = { dinheiro: VSL_UNICA, casa: VSL_UNICA, filho: VSL_UNICA, saude: VSL_UNICA };
 function k(s){ try{ return atob(s).split('').reverse().join(''); }catch(e){ return ''; } }
 var VSL_PLAYER_ID = "", VSL_PLAYER_SCRIPT = "", VSL_CTA_SEC = 2014.9;
