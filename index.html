@@ -56,6 +56,13 @@
      no tempo do vídeo, configurado no painel do VTurb. Nunca por timer de página. */
   .video-wrap{width:100%;max-width:420px;margin:14px auto 8px}
 
+  /* TEXTO DE GARANTIA DO PADRE */
+  .garantia{display:flex;gap:10px;align-items:flex-start;max-width:380px;margin:16px auto 6px;
+    background:#f3eede;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:12px 14px}
+  .garantia svg{flex:0 0 auto;margin-top:1px}
+  .garantia p{color:#5c564b;font-size:13.5px;line-height:1.55}
+  .garantia b{color:var(--ink);font-weight:600}
+
   .rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:26px auto 20px;max-width:300px;color:var(--gold-l)}
   .rule::before,.rule::after{content:"";height:1px;flex:1;background:var(--line)}
 
@@ -116,6 +123,14 @@
         });
       })();
     </script>
+
+    <div class="garantia">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2 L20 5 V11 C20 16 16.5 19.5 12 22 C7.5 19.5 4 16 4 11 V5 Z" stroke="#a5842f" stroke-width="1.5" fill="#faf7f0"/>
+        <path d="M8.5 12 l2.3 2.3 L15.5 9.5" stroke="#2e8b57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p>Reze os nove dias. Se os nós não começarem a soltar, o padre <b>devolve a sua contribuição inteira</b> — e a novena continua sendo sua.</p>
+    </div>
 
     <footer>
       Novena de Nossa Senhora Desatadora dos Nós · As 9 Palavras
